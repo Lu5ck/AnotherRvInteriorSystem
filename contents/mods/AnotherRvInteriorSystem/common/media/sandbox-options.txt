@@ -1,0 +1,29 @@
+VERSION = 1,
+
+option ARIS.FallbackExitCoordiantes
+{
+	type = string,
+	page = ARIS,
+	default = ,
+	translation = ARIS_FallbackExitCoordiantes,
+}
+
+option ARIS.VehiclePositionUpdateThrottle
+{
+	type = integer,
+	min = 1,
+	max = 60,
+	default = 2,
+	page = ARIS,
+	translation = ARIS_VehiclePositionUpdateThrottle,
+}
+
+option ARIS.RvExpiry
+{
+	type = integer,
+	min = 1,
+	max = 8766,
+	default = 336,
+	page = ARIS,
+	translation = ARIS_RvExpiry,
+}

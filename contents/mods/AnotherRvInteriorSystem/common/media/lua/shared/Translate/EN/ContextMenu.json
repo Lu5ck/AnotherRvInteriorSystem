@@ -1,0 +1,15 @@
+{
+    "ContextMenu_ARIS_Exit_RV": "Exit RV",
+    "ContextMenu_ARIS_Dashboard": "RV Dashboard",
+    "ContextMenu_ARIS_NoDestroy": "I shouldn't destroy the vehicle...",
+    "ContextMenu_ARIS_AdminSubMenu": "RV Interior",
+    "ContextMenu_ARIS_RvInfo": "Info",
+    "ContextMenu_ARIS_UnlinkVehicle": "Unlink Vehicle",
+    "ContextMenu_ARIS_ConfirmUnlinkVehicleMessage": "Confirm Unlink Vehicle?",
+    "ContextMenu_ARIS_UnlinkLot": "Unlink Lot",
+    "ContextMenu_ARIS_ConfirmUnlinkLotMessage": "Confirm Unlink Lot?",
+    "ContextMenu_ARIS_TeleportHaywire": "This isn't right...",
+    "ContextMenu_ARIS_CustomLink": "Custom Link",
+    "ContextMenu_ARIS_AdminManager": "Room Manager",
+    "ContextMenu_ARIS_VehicleManager": "Vehicle Manager"
+}

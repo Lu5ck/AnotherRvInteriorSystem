@@ -1,0 +1,47 @@
+version=1
+id=3854287349
+title=Another RV Interior System (Beta)
+description=[quote]
+description=Hello survivors, Another RV Interior System (ARIS) is a RV interior system designed for MP.
+description=Yes, there are a few RV interior mods already but this mod is made for MP in mind, utilizing only vanilla mechanics.
+description=ARIS is based on PRIR and improved upon it.
+description=
+description=ARIS is an framework mod that do not has any interior maps, allowing creation of map mods addons and giving server owner freedom to select their choice of map mods addons.
+description=[/quote]
+description=
+description=[h1][b]Features[/b][/h1]
+description=[quote][list][*]Primarily made for MP, it does work for SP
+description=[*]MP Server is the source of truth, clients will always retrieve and sync data with the server
+description=[*]Not possible to hammer break any walls, RV interior will be RV interior, not a moving fortress. Not applicable to SP
+description=[*]RV interior will be released if not visited or has active player within after X hours. Not applicable to SP
+description=[*]Builtin compatibility with [url=https://steamcommunity.com/workshop/filedetails/?id=2957935793]Another Vehicle Claim System[/url], if claim expiry time exceed RV expiry time, claim expiry will take precedence
+description=[*]RV interior use its own generator, you can refill using RV Dashboard via Light Switch
+description=[*]RV interior use its own water barrel, you can refill and move them using RV Dashboard via Light Switch
+description=[*]RV interior released if vehicle is salvaaged, builtin compatibility with [url=https://steamcommunity.com/workshop/filedetails/?id=2757712197]Vehicle Repair Overhaul[/url]
+description=[*]RV interior cannot be accessed without permission, builtin compatibility with [url=https://steamcommunity.com/workshop/filedetails/?id=2957935793]Another Vehicle Claim System[/url]
+description=[*]Fallback coordinates if someone decided to salvage that vehicle you in, default fallback teleport to Muldraugh
+description=[*]Robost Administration Interfaces
+description=[*]Custom vehicle to room type assignment is saved to json, survives server wipe.
+description=[*]All UI will scale with font
+description=[/list]
+description=[/quote]
+description=
+description=[h1][b]How to make map addons?[/b][/h1]
+description=[quote]
+description=Check dicussion tab
+description=[/quote]
+description=
+description=[quote]
+description=Please rate the mod if you like the mod. If you want to support me or help me, do consider donating! All proceeds will be used to keep KWRR server alive!
+description=
+description=[url=https://ko-fi.com/zomboidkwrr][img]https://i.imgur.com/kNjBV5M.png[/img][/url]
+description=[/quote]
+description=[h1][b]Others[/b][/h1]
+description=[quote]
+description=Check out my other mods [url=https://steamcommunity.com/id/lu5ck/myworkshopfiles/?appid=108600]here[/url]
+description=Source code: https://github.com/Lu5ck/AnotherRvInteriorSystem
+description=[/quote]
+description=
+description=[url=http://theindiestone.com/forums/index.php/topic/2530-mod-permissions/?p=36477][img]https://i.imgur.com/zyRglry.png[/img][/url]
+tags=Build 42;Framework;WIP
+visibility=public

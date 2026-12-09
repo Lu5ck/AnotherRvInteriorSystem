@@ -1,0 +1,11 @@
+{
+    "Sandbox_ARIS": "Another RV Interior System",
+    "Sandbox_ARIS_FallbackExitCoordiantes": "Fallback Exit Coord",
+    "Sandbox_ARIS_FallbackExitCoordiantes_tooltip": "If exit coord lost, use this coord instead (x,y,z)",
+    "Sandbox_ARIS_VehiclePositionUpdateThrottle": "Client Vehicle Update Frequency",
+    "Sandbox_ARIS_VehiclePositionUpdateThrottle_tooltip": "Polling rate of vehicle update on client by real life second",
+    "Sandbox_ARIS_RvExpiry": "RV Lot Expiry",
+    "Sandbox_ARIS_RvExpiry_tooltip": "How many real life hours should the lot be unvisited to unlink?",
+    "Sandbox_ARIS_FastMoveExpiry": "[Experimental] Anti Cheat Bypass Timeout",
+    "Sandbox_ARIS_FastMoveExpiry_tooltip": "Anti cheat not implemented to test this, real life seconds"
+}
